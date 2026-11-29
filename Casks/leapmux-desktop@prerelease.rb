@@ -4,7 +4,7 @@ cask "leapmux-desktop@prerelease" do
   version "0.0.1-dev,20261129-005600"
   sha256 "6fdccff411c1e556f9534f79b80bcf5fe12296acb3fa696aa54b0b41e77d2ccc"
 
-  url "https://github.com/leapmux/leapmux/releases/download/prerelease-20261129-005600/LeapMuxDesktop_0.0.1-dev_arm64.dmg"
+  url "https://github.com/leapmux/leapmux/releases/download/prerelease-#{version.csv.second}/LeapMuxDesktop_#{version.csv.first}_arm64.dmg"
   name "LeapMux Desktop"
   desc "Run a fleet of coding agents on machines you own"
   homepage "https://leapmux.dev/"
