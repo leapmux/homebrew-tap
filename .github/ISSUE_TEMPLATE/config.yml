@@ -1,0 +1,7 @@
+# The release workflow of leapmux/leapmux generates this file with
+# scripts/homebrew-tap.mjs. Do not edit it: the next release overwrites it.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a problem
+    url: https://github.com/leapmux/leapmux/issues
+    about: The release workflow of leapmux/leapmux generates this tap. Report a problem there.
