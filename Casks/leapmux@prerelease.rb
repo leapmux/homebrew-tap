@@ -1,10 +1,10 @@
 # The release workflow of leapmux/leapmux generates this file with
 # scripts/homebrew-tap.mjs. Do not edit it: the next release overwrites it.
 cask "leapmux@prerelease" do
-  version "0.0.1-dev,20261227-075032"
+  version "0.0.1-dev,20261228-022634"
 
   on_macos do
-    sha256 "801f470ce0dd1b71c13708265d98685a66e1f93fd792dfc302b57e7e241bdb50"
+    sha256 "e61b48055295bd747bcf9f228a32a8002e45cbc0e4742613e821a12a48ae5e09"
 
     url "https://github.com/leapmux/leapmux/releases/download/prerelease-#{version.csv.second}/leapmux_#{version.csv.first}_darwin_arm64.tar.gz"
 
@@ -15,7 +15,7 @@ cask "leapmux@prerelease" do
   end
   on_linux do
     on_arm do
-      sha256 "6ceacd3917f6f71b343c248df00128e4f101f1eb8f5f3c0d32ee2b520aa74852"
+      sha256 "602a6a9b4ada496d0576193a916ee4fb08b9320105ea27e47fa7bdd151cc9b2e"
 
       url "https://github.com/leapmux/leapmux/releases/download/prerelease-#{version.csv.second}/leapmux_#{version.csv.first}_linux_arm64.tar.gz"
 
@@ -23,7 +23,7 @@ cask "leapmux@prerelease" do
       binary "leapmux_#{version.csv.first}_linux_arm64/leapmux", target: "lmx"
     end
     on_intel do
-      sha256 "9814f44e0daaab420d4a51181240a60af105a91488f3b05568b66ca262078873"
+      sha256 "285b2dd91c6a725b65679932b39308841a41855b557bcf0e3c432d1142892c27"
 
       url "https://github.com/leapmux/leapmux/releases/download/prerelease-#{version.csv.second}/leapmux_#{version.csv.first}_linux_amd64.tar.gz"
 
