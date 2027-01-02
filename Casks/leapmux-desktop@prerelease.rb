@@ -1,8 +1,8 @@
 # The release workflow of leapmux/leapmux generates this file with
 # scripts/homebrew-tap.mjs. Do not edit it: the next release overwrites it.
 cask "leapmux-desktop@prerelease" do
-  version "0.0.1-dev,20270102-141752"
-  sha256 "d93154fb56e6e81b88876677bcb94c14d8fd3002e323df7b142041dcd0fe49f5"
+  version "0.0.1-dev,20270102-150937"
+  sha256 "20aa65e2910be205629098d45afdf7a89c3d18bcdd97e1e0f145c8851fd02397"
 
   url "https://github.com/leapmux/leapmux/releases/download/prerelease-#{version.csv.second}/LeapMuxDesktop_#{version.csv.first}_arm64.dmg"
   name "LeapMux Desktop"
